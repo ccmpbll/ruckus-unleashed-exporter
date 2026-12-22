@@ -240,5 +240,6 @@ A pre-built dashboard is available at [`dashboards/ruckus-unleashed.json`](dashb
 ## Tested On
 
 - Ruckus R850, Unleashed 200.18.7.101.244
+- Ruckus R850, Unleashed 200.19.7.112.291
 - Ruckus R670, Unleashed 200.19.7.11.283
 
